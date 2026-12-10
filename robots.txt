@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://diksham-enterprises-website.pages.dev/sitemap.xml
+Sitemap: https://diksham.com.np/sitemap.xml
