@@ -1,4 +1,4 @@
 /*
   X-Frame-Options: DENY
   Permissions-Policy: camera=(), microphone=(), geolocation=()
-  Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' 'sha256-cxsxLviB1O4HYQAWbKufqRlh0VmCXQ+woYGxgUi4gaU=' 'sha256-56V1JaZRFB0a3+SF38H1STVffwdTrzVERqvR8P6RrQM=' https://static.cloudflareinsights.com; style-src 'self' 'sha256-IbvJp+LmS0leb2SAsF1/DddHVGK16tLRkVyVD00yTWg='; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-cxsxLviB1O4HYQAWbKufqRlh0VmCXQ+woYGxgUi4gaU=' 'sha256-56V1JaZRFB0a3+SF38H1STVffwdTrzVERqvR8P6RrQM=' https://static.cloudflareinsights.com; style-src 'self' 'sha256-IbvJp+LmS0leb2SAsF1/DddHVGK16tLRkVyVD00yTWg='; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'none'
