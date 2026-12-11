@@ -28,7 +28,8 @@
     --white: #ffffff;
     --gold: #b99b65;
     --text: #283746;
-    --muted: #747d84;
+    --muted: #4b5563;
+    --gold-text: #80632f;
     --border: #e4e0d7;
 
     --heading-font: "Playfair Display", Georgia, serif;
@@ -1038,4 +1039,15 @@ button:focus-visible {
 
 .business-card:hover .business-image img[src*="diksham-japanese-selvedge-denim-fabric-rolls"] {
     transform: none;
+}
+
+/* Stage 10C — accessible text on light backgrounds */
+.about .section-label,
+.journey .section-label,
+.businesses .section-label,
+.brand-section .section-label,
+.contact .section-label,
+.journey-date,
+.business-category {
+    color: var(--gold-text);
 }
