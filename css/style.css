@@ -1007,3 +1007,20 @@ button:focus-visible {
 .about-image:has(img[src="images/mith-japanese-selvedge-denim-collection.webp"]) {height:auto; aspect-ratio:1 / 1; background:#fff;}
 .about-image img[src="images/mith-japanese-selvedge-denim-collection.webp"] {display:block;width:100%;height:100%;object-fit:cover;object-position:center;}
 .business-image img[src="images/diksham-garment-development-craftsmanship.webp"] {object-position:center 58%;}
+
+/* Stage 10A.6 — Japanese textile image framing */
+
+.business-image:has(img[src*="diksham-japanese-selvedge-denim-fabric-rolls"]) {
+    background: #f2f0eb;
+}
+
+.business-image img[src*="diksham-japanese-selvedge-denim-fabric-rolls"] {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+
+.business-card:hover .business-image img[src*="diksham-japanese-selvedge-denim-fabric-rolls"] {
+    transform: none;
+}
